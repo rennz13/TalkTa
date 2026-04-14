@@ -10,10 +10,16 @@
     "test": "jest"
   },
   "dependencies": {
+    "@react-native-clipboard/clipboard": "^1.16.3",
+    "@react-native-voice/voice": "^3.2.4",
+    "@react-native/new-app-screen": "0.85.0",
+    "kuroshiro": "^1.2.0",
+    "kuroshiro-analyzer-kuromoji": "^1.1.0",
     "react": "19.2.3",
     "react-native": "0.85.0",
-    "@react-native/new-app-screen": "0.85.0",
-    "react-native-safe-area-context": "^5.5.2"
+    "react-native-safe-area-context": "^5.5.2",
+    "react-native-tts": "^4.1.1",
+    "wanakana": "^5.3.1"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
